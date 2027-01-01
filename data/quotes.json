@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 23:36:45 CST",
+  "updated_at": "2027-01-01 23:57:45 CST",
   "indices": [
     {
       "name": "上证指数",
@@ -314,14 +314,437 @@
       "raw": "1~大有能源~600403~4.70~4.65~4.63~208821~117342~91479~4.70~4386~4.69~4344~4.68~723~4.67~469~4.66~910~4.71~3048~4.72~3530~4.73~1517~4.74~1573~4.75~3927~~20261231161445~0.05~1.08~4.72~4.60~4.70/208821/97394107~208821~9739~0.87~-5.69~~4.72~4.60~2.58~112.37~112.37~4.23~5.12~4.19~0.63~-2763~4.66~-7.81~-5.57~~~0.94~9739.4107~37.9290~807~   A~GP-A~-32.66~-7.48~0.00~-74.23~-11.20~8.95~4.52~-16.22~-10.65~-36.57~2390812402~2390812402~-11.31~-17.40~2390812402~~~-32.66~0.00~~CNY~0~___D__F__N~4.80~-4446~"
     }
   ],
-  "errors": [
-    "industry_today failed: 82.push2: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) | status=502 body='<html>\\r\\n<head><title>502 Bad Gateway</title></head>\\r\\n<body>\\r\\n<center><h1>502 Bad Gateway</h1></cente'",
-    "concept_today failed: 82.push2: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) | status=None body=''",
-    "industry_5d failed: 23.push2: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) | status=None body=''",
-    "concept_5d failed: 23.push2: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) | status=None body=''"
+  "errors": [],
+  "industry_today": [
+    {
+      "code": "BK1207",
+      "name": "计算机",
+      "pct": 6.1,
+      "main_inflow": 13483778304.0,
+      "main_pct": 7.26
+    },
+    {
+      "code": "BK0737",
+      "name": "软件开发",
+      "pct": 7.67,
+      "main_inflow": 5745015296.0,
+      "main_pct": 6.92
+    },
+    {
+      "code": "BK1444",
+      "name": "IT服务Ⅲ",
+      "pct": 5.19,
+      "main_inflow": 5653747712.0,
+      "main_pct": 8.69
+    },
+    {
+      "code": "BK1238",
+      "name": "IT服务Ⅱ",
+      "pct": 5.19,
+      "main_inflow": 5653747712.0,
+      "main_pct": 8.69
+    },
+    {
+      "code": "BK0478",
+      "name": "有色金属",
+      "pct": 2.55,
+      "main_inflow": 5212823808.0,
+      "main_pct": 5.89
+    },
+    {
+      "code": "BK1201",
+      "name": "电子",
+      "pct": 2.09,
+      "main_inflow": 5137711872.0,
+      "main_pct": 2.17
+    },
+    {
+      "code": "BK1448",
+      "name": "横向通用软件",
+      "pct": 11.54,
+      "main_inflow": 3907723008.0,
+      "main_pct": 7.52
+    },
+    {
+      "code": "BK1287",
+      "name": "工业金属",
+      "pct": 3.4,
+      "main_inflow": 3259709920.0,
+      "main_pct": 11.51
+    },
+    {
+      "code": "BK1615",
+      "name": "铜",
+      "pct": 6.82,
+      "main_inflow": 3239977584.0,
+      "main_pct": 18.39
+    },
+    {
+      "code": "BK1036",
+      "name": "半导体",
+      "pct": 2.36,
+      "main_inflow": 2593553152.0,
+      "main_pct": 1.93
+    },
+    {
+      "code": "BK0735",
+      "name": "计算机设备",
+      "pct": 4.9,
+      "main_inflow": 2085014960.0,
+      "main_pct": 5.53
+    },
+    {
+      "code": "BK1446",
+      "name": "其他计算机设备",
+      "pct": 4.92,
+      "main_inflow": 1970319696.0,
+      "main_pct": 6.24
+    },
+    {
+      "code": "BK1447",
+      "name": "垂直应用软件",
+      "pct": 6.08,
+      "main_inflow": 1837292624.0,
+      "main_pct": 5.91
+    },
+    {
+      "code": "BK0481",
+      "name": "汽车零部件",
+      "pct": 2.57,
+      "main_inflow": 1493305088.0,
+      "main_pct": 2.83
+    },
+    {
+      "code": "BK1211",
+      "name": "汽车",
+      "pct": 2.28,
+      "main_inflow": 1447661056.0,
+      "main_pct": 2.28
+    }
+  ],
+  "concept_today": [
+    {
+      "code": "BK0596",
+      "name": "融资融券",
+      "pct": 2.08,
+      "main_inflow": 25561993216.0,
+      "main_pct": 2.19
+    },
+    {
+      "code": "BK1689",
+      "name": "基金减仓",
+      "pct": 2.01,
+      "main_inflow": 17032015872.0,
+      "main_pct": 2.44
+    },
+    {
+      "code": "BK0804",
+      "name": "深股通",
+      "pct": 2.16,
+      "main_inflow": 16072988416.0,
+      "main_pct": 2.55
+    },
+    {
+      "code": "BK0867",
+      "name": "富时罗素",
+      "pct": 1.66,
+      "main_inflow": 15735013376.0,
+      "main_pct": 2.49
+    },
+    {
+      "code": "BK0800",
+      "name": "人工智能",
+      "pct": 3.8,
+      "main_inflow": 13830808064.0,
+      "main_pct": 4.66
+    },
+    {
+      "code": "BK0879",
+      "name": "标准普尔",
+      "pct": 1.24,
+      "main_inflow": 12705207040.0,
+      "main_pct": 2.68
+    },
+    {
+      "code": "BK0821",
+      "name": "MSCI中国",
+      "pct": 1.65,
+      "main_inflow": 12208828416.0,
+      "main_pct": 2.22
+    },
+    {
+      "code": "BK0854",
+      "name": "华为概念",
+      "pct": 3.48,
+      "main_inflow": 12129721600.0,
+      "main_pct": 4.08
+    },
+    {
+      "code": "BK1104",
+      "name": "信创",
+      "pct": 6.66,
+      "main_inflow": 11429788928.0,
+      "main_pct": 6.27
+    },
+    {
+      "code": "BK0634",
+      "name": "大数据",
+      "pct": 4.88,
+      "main_inflow": 10702787584.0,
+      "main_pct": 6.89
+    },
+    {
+      "code": "BK0655",
+      "name": "网络安全",
+      "pct": 7.72,
+      "main_inflow": 10103012864.0,
+      "main_pct": 7.45
+    },
+    {
+      "code": "BK0579",
+      "name": "云计算",
+      "pct": 6.01,
+      "main_inflow": 9762906112.0,
+      "main_pct": 7.52
+    },
+    {
+      "code": "BK0568",
+      "name": "深成500",
+      "pct": 2.06,
+      "main_inflow": 9552676864.0,
+      "main_pct": 2.68
+    },
+    {
+      "code": "BK0683",
+      "name": "央国企改革",
+      "pct": 1.57,
+      "main_inflow": 9203292160.0,
+      "main_pct": 2.45
+    },
+    {
+      "code": "BK0891",
+      "name": "芯片概念",
+      "pct": 2.91,
+      "main_inflow": 9177503232.0,
+      "main_pct": 3.86
+    }
+  ],
+  "industry_5d": [
+    {
+      "code": "BK1207",
+      "name": "计算机",
+      "pct": 3.76,
+      "main_inflow": 12659999488.0,
+      "main_pct": 1.75
+    },
+    {
+      "code": "BK1448",
+      "name": "横向通用软件",
+      "pct": 20.67,
+      "main_inflow": 7024113520.0,
+      "main_pct": 3.72
+    },
+    {
+      "code": "BK0737",
+      "name": "软件开发",
+      "pct": 7.2,
+      "main_inflow": 6818387712.0,
+      "main_pct": 2.21
+    },
+    {
+      "code": "BK1033",
+      "name": "电池",
+      "pct": 0.96,
+      "main_inflow": 4158208112.0,
+      "main_pct": 1.77
+    },
+    {
+      "code": "BK0478",
+      "name": "有色金属",
+      "pct": 0.25,
+      "main_inflow": 3718662224.0,
+      "main_pct": 1.2
+    },
+    {
+      "code": "BK1444",
+      "name": "IT服务Ⅲ",
+      "pct": 0.97,
+      "main_inflow": 3058807296.0,
+      "main_pct": 1.17
+    },
+    {
+      "code": "BK1238",
+      "name": "IT服务Ⅱ",
+      "pct": 0.97,
+      "main_inflow": 3058807296.0,
+      "main_pct": 1.17
+    },
+    {
+      "code": "BK1446",
+      "name": "其他计算机设备",
+      "pct": 2.76,
+      "main_inflow": 2826318704.0,
+      "main_pct": 2.19
+    },
+    {
+      "code": "BK0735",
+      "name": "计算机设备",
+      "pct": 2.5,
+      "main_inflow": 2782803824.0,
+      "main_pct": 1.82
+    },
+    {
+      "code": "BK1027",
+      "name": "小金属",
+      "pct": 5.16,
+      "main_inflow": 2533937360.0,
+      "main_pct": 2.72
+    },
+    {
+      "code": "BK1615",
+      "name": "铜",
+      "pct": 2.34,
+      "main_inflow": 2432746864.0,
+      "main_pct": 6.66
+    },
+    {
+      "code": "BK1302",
+      "name": "电池化学品",
+      "pct": 3.12,
+      "main_inflow": 2241892032.0,
+      "main_pct": 2.44
+    },
+    {
+      "code": "BK1303",
+      "name": "锂电池",
+      "pct": -0.68,
+      "main_inflow": 2015210256.0,
+      "main_pct": 1.84
+    },
+    {
+      "code": "BK1626",
+      "name": "稀土",
+      "pct": 10.52,
+      "main_inflow": 1465645936.0,
+      "main_pct": 3.56
+    },
+    {
+      "code": "BK1287",
+      "name": "工业金属",
+      "pct": -1.25,
+      "main_inflow": 1271022736.0,
+      "main_pct": 1.7
+    }
+  ],
+  "concept_5d": [
+    {
+      "code": "BK0655",
+      "name": "网络安全",
+      "pct": 10.51,
+      "main_inflow": 15574340352.0,
+      "main_pct": 2.94
+    },
+    {
+      "code": "BK1104",
+      "name": "信创",
+      "pct": 5.78,
+      "main_inflow": 10824828928.0,
+      "main_pct": 1.52
+    },
+    {
+      "code": "BK1047",
+      "name": "数据安全",
+      "pct": 13.64,
+      "main_inflow": 10495776000.0,
+      "main_pct": 3.61
+    },
+    {
+      "code": "BK0634",
+      "name": "大数据",
+      "pct": 1.77,
+      "main_inflow": 8391091456.0,
+      "main_pct": 1.31
+    },
+    {
+      "code": "BK0579",
+      "name": "云计算",
+      "pct": 3.72,
+      "main_inflow": 8337502464.0,
+      "main_pct": 1.6
+    },
+    {
+      "code": "BK1781",
+      "name": "华为鲲鹏",
+      "pct": 6.96,
+      "main_inflow": 7349941504.0,
+      "main_pct": 1.66
+    },
+    {
+      "code": "BK0897",
+      "name": "IPv6",
+      "pct": 12.55,
+      "main_inflow": 6561755872.0,
+      "main_pct": 4.4
+    },
+    {
+      "code": "BK0920",
+      "name": "车联网(车路云)",
+      "pct": 0.66,
+      "main_inflow": 6561186304.0,
+      "main_pct": 1.48
+    },
+    {
+      "code": "BK1061",
+      "name": "数字经济",
+      "pct": 0.78,
+      "main_inflow": 6152617472.0,
+      "main_pct": 1.6
+    },
+    {
+      "code": "BK0883",
+      "name": "数字货币",
+      "pct": 7.46,
+      "main_inflow": 6087460352.0,
+      "main_pct": 2.06
+    },
+    {
+      "code": "BK0696",
+      "name": "国产软件",
+      "pct": 3.57,
+      "main_inflow": 5974319104.0,
+      "main_pct": 1.23
+    },
+    {
+      "code": "BK0710",
+      "name": "量子科技",
+      "pct": 5.85,
+      "main_inflow": 5907963648.0,
+      "main_pct": 1.65
+    },
+    {
+      "code": "BK0667",
+      "name": "安防概念",
+      "pct": 0.91,
+      "main_inflow": 5014482048.0,
+      "main_pct": 2.18
+    },
+    {
+      "code": "BK0695",
+      "name": "小金属概念",
+      "pct": 1.45,
+      "main_inflow": 4786879648.0,
+      "main_pct": 1.64
+    },
+    {
+      "code": "BK1794",
+      "name": "智算中心（AIDC）",
+      "pct": -0.38,
+      "main_inflow": 4747387392.0,
+      "main_pct": 0.78
+    }
   ],
   "limit_stats": {
-    "date": "20261231",
+    "date": "20270101",
     "zt_count": 77,
     "dt_count": 16
   }
